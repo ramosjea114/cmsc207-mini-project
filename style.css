@@ -1,0 +1,210 @@
+/* set sizing to border box method */
+html {
+	box-sizing: border-box;
+	
+	/* add a fancy background */
+	background-color: #2c3e50;
+	background-size: 8px 8px;
+}
+
+*, *:before, *:after {
+	box-sizing: inherit;
+}
+
+/* set maximum and minimum widths for the body and center within the viewport */
+body {
+	background-color: #f5f5f5;
+	font-family: sans-serif;
+	margin-left: auto;
+	margin-right: auto;
+	max-width: 1024px;
+	min-width: 256px;
+	padding-top: 8px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	padding-right: 24px;	
+}
+/* header */
+header p {
+	float: left;
+	font-size: 16px;
+	font-weight: bold;
+	margin-top: 0px;
+}
+
+header h1 {
+	font-size: 32px;
+	text-align: left;
+	margin-bottom: 4px;
+	color: #2c3e50;
+}
+
+header h2 {
+	color: #2c3e50;
+	font-size: 16px;
+	text-align: left;
+	margin-top: 0px;
+	color: #888888;
+}
+
+/* the menu */
+nav ul {
+	list-style-type: none;
+	background-color: white;
+	border: 2px solid #2c3e50;
+	border-radius: 10px;
+	font-family: sans-serif;
+	font-weight: bold;
+	padding: 16px;
+}
+
+nav ul li{
+	display: inline;
+	border-right: 2px solid #2c3e50;
+	padding-right: 8px;
+	padding-left: 8px;
+}
+
+nav ul li:last-child{
+	border-right: none;	
+}
+
+nav ul li a{
+	text-decoration: none;
+	color: #2c3e50;
+}	
+
+nav li.selected{
+	color:  #2c3e50;
+}
+
+nav li a:hover {
+	text-decoration: underline;
+}
+
+/*contents*/
+article,aside section p {
+	text-align: justify;
+}
+
+
+section {
+	background-color: #FFFFFF;
+	margin-bottom: 24px;
+	/* min-height: 320px;*/
+	padding-left: 24px;
+	padding-right: 24px;
+}
+
+img.grad{
+	float: left;
+	height: 264px;	
+	margin-bottom: 24px;
+	margin-right: 24px;
+}
+
+img.small{
+	float: left;
+	height: 200px;	
+	margin-bottom: 24px;
+	margin-right: 24px;
+}
+
+img.large{
+	width: 100%;	
+}
+
+/* the aside */
+img.medium{
+	max-width: 360px;
+	width: 50%
+}
+
+
+/*the footer */
+footer {
+	text-align: center;
+	margin-top: 20px;
+	font-size: 12px;
+}
+
+footer .contact {
+	margin-top: 5px;
+}
+
+body, section, img, button {
+	border: 2px solid Gray;
+	border-radius: 16px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+	padding: 10px 15px;
+	text-align: center;
+    background-color: #888888;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* the elements that are specific to a wide viewport (over 56em) */
+@media all and (min-width: 900px){
+	article {
+		float: left;
+		width: 65%;
+	}
+	
+	aside {
+		float: right;
+		padding-left: 6px;
+		width: 34%;
+	}
+	
+	aside iframe {
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+		max-width: 100%;
+	}
+	
+	footer {
+		clear: both;
+	}
+}	
+
+
+
+
+/* other miscs discussed in CodeDojo */
+p.top-tip {
+	border: 4px dashed #00AFEB;
+	border-radius: 10px;
+	padding: 16px;
+	background-color: #C5EBFB;
+}
+
+p.top-tip::before {
+	color: orange;
+	content: "TOP TIP: ";
+	font-weight: bold;
+}	
+
+a:link, a:visited  {
+	color: #2c3e50;
+}
+
+button:hover, a:hover {
+	text-decoration: underline;
+}
+
+button:hover{
+	background-color: #2c3e50;
+}
+
+a:active {
+	text-decoration: underline;
+	background-color: black;
+	color: white;
+}
